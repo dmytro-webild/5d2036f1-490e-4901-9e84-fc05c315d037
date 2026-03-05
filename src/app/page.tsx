@@ -55,7 +55,7 @@ export default function LandingPage() {
           tagAnimation="slide-up"
           buttons={[
             { text: "Start Your Project", href: "#contact" },
-            { text: "View Our Work", href: "#featured-work" },
+            { text: "See Our Process", href: "#process" },
           ]}
           buttonAnimation="slide-up"
           background={{ variant: "radial-gradient" }}
@@ -105,7 +105,6 @@ export default function LandingPage() {
           tag="Services"
           tagIcon={Sparkles}
           tagAnimation="slide-up"
-          buttons={[{ text: "Explore All Services", href: "#" }]}
           features={[
             {
               id: "web-design",              label: "Web Design",              title: "Website Design & Development",              items: [
