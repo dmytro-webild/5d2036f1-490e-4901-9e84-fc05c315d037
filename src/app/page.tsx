@@ -105,6 +105,7 @@ export default function LandingPage() {
           tag="Services"
           tagIcon={Sparkles}
           tagAnimation="slide-up"
+          buttons={[{ text: "Explore All Services", href: "#" }]}
           features={[
             {
               id: "web-design",              label: "Web Design",              title: "Website Design & Development",              items: [
